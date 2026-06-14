@@ -1,4 +1,4 @@
-# Activity 13: Motion Fun - Discovery Challenge
+# Activity 05: Motion Fun - Discovery Challenge
 
 Welcome to the Motion Fun discovery challenge! This is a **working Expo app** that's **70% complete** and ready for you to explore and enhance with motion detection features.
 
